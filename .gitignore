@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtualenv
+.venv/
+
+# Dataset et modèles lourds
+dataset/
+model/
+*.h5
+
